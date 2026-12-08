@@ -1,6 +1,6 @@
 # arch-install
 
-Arch Linux with the CachyOS kernel and repos, btrfs, Limine and bootable snapshots. Bare system, no desktop.
+Arch Linux with the CachyOS kernel and repos, btrfs, Limine and bootable snapshots. Plus an optional Cinnamon desktop script.
 
 ## Use
 
@@ -12,6 +12,17 @@ bash arch-install.sh
 ```
 
 It asks keyboard, time zone, language, computer name, user, password and the disk. The disk you pick is erased: it shows what is on it and you type its name to confirm.
+
+## Desktop (Cinnamon)
+
+After the first reboot, log in and run:
+
+```
+curl -fsSLO https://raw.githubusercontent.com/txnze/dotfiles/main/cinnamon.sh
+bash cinnamon.sh
+```
+
+Installs Cinnamon, a terminal, audio, bluetooth, fonts, archive support, firewall and paru. Real PC with an AMD GPU: drivers. No apps: install your own. Adds aliases: `cin` starts Cinnamon (Wayland), `cinx` the X11 fallback.
 
 ## What you get
 
